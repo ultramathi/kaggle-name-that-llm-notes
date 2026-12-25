@@ -1,0 +1,14 @@
+{
+  "n_v2": 485801,
+  "n_v3": 458692,
+  "dropped": 27109,
+  "recovered_empty_pids": 132118,
+  "n_nonempty_pid_v3": 445836,
+  "dropped_leak": 21190,
+  "dropped_bad_pair": 5949,
+  "thr_c_q995": 0.8413059711456299,
+  "thr_p_q995": 0.8537417054176331,
+  "gem37_count": 10741,
+  "qwen38_count": 7612,
+  "n_source_tags": 28
+}

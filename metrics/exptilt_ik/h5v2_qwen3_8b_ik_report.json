@@ -1,0 +1,61 @@
+{
+  "tag": "h5v2_qwen3_8b",
+  "step": 8000,
+  "causality_dQ": 2.9802322387695312e-08,
+  "causality_dG": 0.0,
+  "identity_err": 3.337860107421875e-06,
+  "standalone": {
+    "FULL (I - K)": {
+      "ba": 0.42573,
+      "nll": 1.49697,
+      "T": 1.0553,
+      "raw_std": 3.4761
+    },
+    "INNOVATION ONLY (I)": {
+      "ba": 0.33012,
+      "nll": 1.79548,
+      "T": 1.2157,
+      "raw_std": 3.2659
+    },
+    "PREFIX ONLY (-K)": {
+      "ba": 0.16229,
+      "nll": 2.8209,
+      "T": 3.0215,
+      "raw_std": 1.8635
+    },
+    "INNOV first-third": {
+      "ba": 0.22153,
+      "nll": 2.23554,
+      "T": 1.1463,
+      "raw_std": 1.8788
+    },
+    "INNOV last-third": {
+      "ba": 0.2749,
+      "nll": 2.03264,
+      "T": 1.2124,
+      "raw_std": 2.3299
+    }
+  },
+  "blends": {
+    "FULL (I - K)": {
+      "alpha_mean": 0.0,
+      "d_ba_pp": 0.0,
+      "d_nll": 0.0
+    },
+    "INNOVATION ONLY (I)": {
+      "alpha_mean": 0.0,
+      "d_ba_pp": 0.0,
+      "d_nll": 0.0
+    },
+    "PREFIX ONLY (-K)": {
+      "alpha_mean": 0.0,
+      "d_ba_pp": 0.0,
+      "d_nll": 0.0
+    },
+    "INNOV_AFTER_PREFIX": {
+      "alpha_mean": 0.0,
+      "d_ba_pp": 0.0,
+      "d_nll": 0.0
+    }
+  }
+}

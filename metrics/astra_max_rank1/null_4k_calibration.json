@@ -1,0 +1,129 @@
+{
+  "bge_null": {
+    "0.8": {
+      "fp_links_4k": 2799,
+      "fpr_ppm": 349.962
+    },
+    "0.82": {
+      "fp_links_4k": 2039,
+      "fpr_ppm": 254.939
+    },
+    "0.84": {
+      "fp_links_4k": 1527,
+      "fpr_ppm": 190.923
+    },
+    "0.86": {
+      "fp_links_4k": 1159,
+      "fpr_ppm": 144.911
+    },
+    "0.88": {
+      "fp_links_4k": 792,
+      "fpr_ppm": 99.025
+    },
+    "0.89": {
+      "fp_links_4k": 633,
+      "fpr_ppm": 79.145
+    },
+    "0.9": {
+      "fp_links_4k": 498,
+      "fpr_ppm": 62.266
+    },
+    "0.91": {
+      "fp_links_4k": 371,
+      "fpr_ppm": 46.387
+    },
+    "0.92": {
+      "fp_links_4k": 247,
+      "fpr_ppm": 30.883
+    },
+    "0.94": {
+      "fp_links_4k": 94,
+      "fpr_ppm": 11.753
+    }
+  },
+  "word_null": {
+    "0.18": {
+      "fp_links_4k": 2316,
+      "fpr_ppm": 289.572
+    },
+    "0.2": {
+      "fp_links_4k": 1983,
+      "fpr_ppm": 247.937
+    },
+    "0.22": {
+      "fp_links_4k": 1724,
+      "fpr_ppm": 215.554
+    },
+    "0.25": {
+      "fp_links_4k": 1368,
+      "fpr_ppm": 171.043
+    },
+    "0.28": {
+      "fp_links_4k": 1085,
+      "fpr_ppm": 135.659
+    },
+    "0.3": {
+      "fp_links_4k": 907,
+      "fpr_ppm": 113.403
+    },
+    "0.35": {
+      "fp_links_4k": 566,
+      "fpr_ppm": 70.768
+    },
+    "0.4": {
+      "fp_links_4k": 344,
+      "fpr_ppm": 43.011
+    }
+  },
+  "bge_vault": [
+    {
+      "bge_thr": 0.8,
+      "rec": 0.7671,
+      "vt_fp": 15,
+      "null4k_fp": 2799,
+      "est_4k_prec": 0.4351
+    },
+    {
+      "bge_thr": 0.82,
+      "rec": 0.7195,
+      "vt_fp": 0,
+      "null4k_fp": 2039,
+      "est_4k_prec": 0.4979
+    },
+    {
+      "bge_thr": 0.84,
+      "rec": 0.6634,
+      "vt_fp": 0,
+      "null4k_fp": 1527,
+      "est_4k_prec": 0.5497
+    },
+    {
+      "bge_thr": 0.86,
+      "rec": 0.587,
+      "vt_fp": 0,
+      "null4k_fp": 1159,
+      "est_4k_prec": 0.5873
+    },
+    {
+      "bge_thr": 0.88,
+      "rec": 0.4807,
+      "vt_fp": 0,
+      "null4k_fp": 792,
+      "est_4k_prec": 0.6304
+    },
+    {
+      "bge_thr": 0.9,
+      "rec": 0.3522,
+      "vt_fp": 0,
+      "null4k_fp": 498,
+      "est_4k_prec": 0.6653
+    },
+    {
+      "bge_thr": 0.92,
+      "rec": 0.2041,
+      "vt_fp": 0,
+      "null4k_fp": 247,
+      "est_4k_prec": 0.699
+    }
+  ]
+}

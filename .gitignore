@@ -1,0 +1,22 @@
+# Weights, datasets, raw competition data, and local scratch
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.parquet
+*.npz
+*.npy
+*.tar.gz
+*.zip
+*.xz
+__pycache__/
+*.pyc
+.env
+*.token
+.hf_token
+train.csv
+test.csv
+sample_submission.csv
+submission.csv
+.DS_Store
