@@ -38,7 +38,7 @@ Note that Kaggle marks timed-out notebooks as `COMPLETE` with a blank `publicSco
 | `60423803` | 2026-12-25 | `ntl-hc11-muse30b-8l-first` | blank (timeout) | 9h timeout |
 | `60433211` | 2026-12-25 | `ntl-hc12-12k-specialists` | blank (timeout) | 9h timeout |
 | `60441323` | 2026-12-25 | `ntl-hc12-fast v2` | PENDING | ~4.6 to 5.0h cut, `native_share=0`, `sinkhorn=0`, `latest_start=5.6` |
-| TBD | 2026-12-25 | `ntl-hc13-r64-q14pair v3` | smoke running | r64 Muse+M24 soups + 3 clean_v4 specs (`cg[claude5]`) + `q14_pair` |
+| `60454884` | 2026-12-25 | `ntl-hc13-r64-q14pair v3` | PENDING | All 2xT4 smoke PASS (`muse_r64` 0.774 @ 328 tok/s, `m24_r64` 0.792, `phi4` 0.830, `q14` 0.943, `gem` 0.917, `gpt` 0.867, `cg[claude5]` 1.000, `pair` SDPA PASS) |
 
 For context, the best public notebooks on December 25, 2026 sat around `0.773` to `0.775` (with forks adding `emilianoneosephiroth/ntl-qwen3-14b-pair-adapters` targeting `0.78+`). Top of leaderboard was `0.857`.
 

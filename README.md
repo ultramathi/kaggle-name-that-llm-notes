@@ -9,9 +9,10 @@ I decided to stop competing on December 25, 2026 and dismantle the GPU fleet and
 - Competition leaderboard #1 (`Xiaoh`): `0.857` (top 10 cutoff: `0.837`).
 - Best confirmed public score from my account: **`0.769`** (`ntl-hc9-os-m24-soup5 v1`, submission `60406677`).
 - Best internal 5-fold prompt-grouped CV (`train.csv`, 2,699 rows, 150 prompts): `0.81656` balanced accuracy / `0.50280` NLL (`teacher_oof_v1` + `muse_r64` + `m24_r64` + three clean_v4 specialists).
-- Pending Kaggle runs when this repo was first pushed:
-  - `60441323` (`ntl-hc12-fast v2`, submitted `2026-12-25 10:30 UTC`): `PENDING` (I will update this README once Kaggle finishes scoring).
-  - `ultramathi/ntl-hc13-r64-q14pair` (`v3` pushed `2026-12-25`, smoke test running on 2xT4 before submission).
+- Pending Kaggle runs when this repo was last updated:
+  - `60441323` (`ntl-hc12-fast v2`, submitted `2026-12-25 10:30 UTC`): `PENDING`.
+  - `60454884` (`ntl-hc13-r64-q14pair v3`, submitted `2026-12-25 17:05 UTC` after passing all 2xT4 smoke checks): `PENDING`.
+  I will update this README and `EXPERIMENTS.md` once both finish scoring.
 
 ## What is NOT in this repo
 
