@@ -4,15 +4,16 @@ This repo holds the scripts, aggregate metrics, data audits, and engineering not
 
 I decided to stop competing on December 25, 2026 and dismantle the GPU fleet and large model weights. The compute and time cost stopped making sense relative to the gap left to first place. Rather than letting the benchmarks, bugs, and failed ideas sit privately on a cloud volume, I am publishing everything here so anyone else working on LLM authorship attribution can skip the traps I fell into.
 
-## Status as of December 25, 2026
+## Final Status (December 26, 2026)
 
-- Competition leaderboard #1 (`Xiaoh`): `0.857` (top 10 cutoff: `0.837`).
+- Competition leaderboard #1 when wrapping up (`Xiaoh`): `0.862` (`#2 Cong Lu: 0.853`).
 - Best confirmed public score from my account: **`0.769`** (`ntl-hc9-os-m24-soup5 v1`, submission `60406677`).
 - Best internal 5-fold prompt-grouped CV (`train.csv`, 2,699 rows, 150 prompts): `0.81656` balanced accuracy / `0.50280` NLL (`teacher_oof_v1` + `muse_r64` + `m24_r64` + three clean_v4 specialists).
-- Pending Kaggle runs when this repo was last updated:
-  - `60441323` (`ntl-hc12-fast v2`, submitted `2026-12-25 10:30 UTC`): `PENDING`.
-  - `60454884` (`ntl-hc13-r64-q14pair v3`, submitted `2026-12-25 17:05 UTC` after passing all 2xT4 smoke checks): `PENDING`.
-  I will update this README and `EXPERIMENTS.md` once both finish scoring.
+- Final two submissions checked after wind-down:
+  - `60441323` (`ntl-hc12-fast v2`, submitted `2026-12-25 10:30 UTC`): **`0.750`** (`-0.019` vs `0.769`).
+  - `60454884` (`ntl-hc13-r64-q14pair v3`, submitted `2026-12-25 17:05 UTC` after passing all 2xT4 smoke checks): `COMPLETE` with blank score (9-hour notebook timeout on the hidden rerun).
+
+Neither final submission beat `0.769`. See `EXPERIMENTS.md` and `INFRA_AND_POSTMORTEMS.md` for the honest breakdown of why `hc12-fast` regressed and why `hc13` still timed out despite `--bicl_latest_start_h 5.3`.
 
 ## What is NOT in this repo
 

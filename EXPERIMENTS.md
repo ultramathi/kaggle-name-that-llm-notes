@@ -37,8 +37,8 @@ Note that Kaggle marks timed-out notebooks as `COMPLETE` with a blank `publicSco
 | `60417408` | 2026-12-25 | `ntl-hc10b-musev2-nemo-first` | blank (timeout) | 9h timeout |
 | `60423803` | 2026-12-25 | `ntl-hc11-muse30b-8l-first` | blank (timeout) | 9h timeout |
 | `60433211` | 2026-12-25 | `ntl-hc12-12k-specialists` | blank (timeout) | 9h timeout |
-| `60441323` | 2026-12-25 | `ntl-hc12-fast v2` | PENDING | ~4.6 to 5.0h cut, `native_share=0`, `sinkhorn=0`, `latest_start=5.6` |
-| `60454884` | 2026-12-25 | `ntl-hc13-r64-q14pair v3` | PENDING | All 2xT4 smoke PASS (`muse_r64` 0.774 @ 328 tok/s, `m24_r64` 0.792, `phi4` 0.830, `q14` 0.943, `gem` 0.917, `gpt` 0.867, `cg[claude5]` 1.000, `pair` SDPA PASS) |
+| `60441323` | 2026-12-25 | `ntl-hc12-fast v2` | **`0.750`** | `-0.019` vs `0.769`; dropped `bicl_mistral`/`bicl_gemma4`, `native_share=0`, `os_muse30b_8l_soup5_12k` at `w=0.80` + 2 specs `twin=1.0` |
+| `60454884` | 2026-12-25 | `ntl-hc13-r64-q14pair v3` | blank (timeout) | Passed all 2xT4 smoke checks (`muse_r64` 0.774 @ 328 tok/s, `m24_r64` 0.792, `phi4` 0.830, `q14` 0.943, `gem` 0.917, `gpt` 0.867, `cg[claude5]` 1.000, `pair` SDPA PASS), then timed out at 9h on hidden rerun |
 
 For context, the best public notebooks on December 25, 2026 sat around `0.773` to `0.775` (with forks adding `emilianoneosephiroth/ntl-qwen3-14b-pair-adapters` targeting `0.78+`). Top of leaderboard was `0.857`.
 

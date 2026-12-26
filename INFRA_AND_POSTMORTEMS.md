@@ -42,11 +42,14 @@ Root cause:
 - `--native_share 0.40` kept slow native passes active.
 - Adding extra large readers (`bicl_gemma4`, `bicl_mistral`, and `os_nemo12b_soup5`) pushed worst-case runtime past 9 hours once slow disk mounting or long test batches hit.
 
-Fix applied in `hc12-fast v2` (`60441323`) and `hc13 v3`:
+Fix applied in `hc12-fast v2` (`60441323`) and `hc13 v3` (`60454884`):
 - Set `--native_share 0.0` and `--sinkhorn 0.0`.
 - Drop redundant readers (`bicl_mistral`, `bicl_gemma4`, and later `os_nemo12b_soup5`).
 - Lower `--bicl_latest_start_h` to `5.6` (`hc12-fast`) and `5.3` (`hc13`).
-- Gate the Kaggle rerun carefully against the actual smoke test throughput (`355 tok/s` for Muse-30B r320).
+
+**Final outcome (December 26, 2026):**
+- `hc12-fast v2` (`60441323`) **completed inside the 9-hour limit** (around 8h wall time including queue) and scored **`0.750`**, down `-0.019` from `hc9` (`0.769`). Dropping `bicl_mistral`/`bicl_gemma4` and `native_share=0.0` while placing `w=0.80` of the Bi-Cluster blend on one 12k One-Stage soup (`os_muse30b_8l_soup5_12k`) plus `twin=1.0` on two specialists concentrated too much domain-shift risk onto our own Muse-30B checkpoint, echoing the earlier `hc4` (`0.758`) regression when two pure-S2 Q14 folds overrode the base stack. Keeping strong public anchors blended conservatively (`hc9` only added `os_m24_soup5` at `w=0.28`) consistently beat aggressive replacement on the public leaderboard, even when internal CV moved strongly up.
+- `hc13 v3` (`60454884`) **still timed out at 9 hours** (status `COMPLETE`, blank score) despite passing every 2xT4 smoke check and lowering `--bicl_latest_start_h` to `5.3`. On the hidden rerun, checking elapsed time only before launching each reader is not enough when multiple 30B+ adapter loads plus `pair_reader_worker.py` (5 sequential LoRA merges) run back to back under variable Kaggle disk I/O (`20` to `264 MB/s`). A real wall-clock budget needs a strict per-reader timeout (`subprocess.run(..., timeout=...)`) and graceful skip back to the already-finished base predictions.
 
 ## 4. Two Bugs Caught During `hc13` Build and Smoke Test
 
